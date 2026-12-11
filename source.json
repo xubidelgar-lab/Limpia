@@ -1,0 +1,25 @@
+{
+  "name": "Limpia de Xuban",
+  "subtitle": "Mi app personal",
+  "iconURL": "https://raw.githubusercontent.com/xubidelgar-lab/limpia/main/docs/icon.png",
+  "apps": [
+    {
+      "name": "Limpia",
+      "bundleIdentifier": "com.xuban.limpia",
+      "developerName": "Xuban",
+      "subtitle": "Limpia tu galería deslizando",
+      "localizedDescription": "Desliza a la derecha para quedarte una foto y a la izquierda para borrarla. Al final se borra todo junto con una sola confirmación.",
+      "iconURL": "https://raw.githubusercontent.com/xubidelgar-lab/limpia/main/docs/icon.png",
+      "tintColor": "18A096",
+      "category": "utilities",
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Limpia necesita ver tu galería para enseñarte las fotos y vídeos y borrar los que elijas."
+        }
+      }
+    }
+  ],
+  "news": []
+}

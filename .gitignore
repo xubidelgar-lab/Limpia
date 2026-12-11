@@ -13,3 +13,4 @@ Packages/
 # macOS / Windows
 .DS_Store
 Thumbs.db
+Limpia/Info.plist
