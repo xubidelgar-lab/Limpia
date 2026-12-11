@@ -17,13 +17,18 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-26
+    # Los Mac arm64 de GitHub iban sin capacidad; se usa el Mac Intel con Xcode 26.
+    runs-on: macos-15-intel
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
-      - name: Versión de Xcode
-        run: xcodebuild -version
+      - name: Elegir Xcode 26
+        run: |
+          ls -d /Applications/Xcode*.app
+          XC=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$XC" ]; then sudo xcode-select -s "$XC"; fi
+          xcodebuild -version
 
       - name: Instalar XcodeGen
         run: brew install xcodegen
