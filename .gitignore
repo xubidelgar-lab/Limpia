@@ -1,0 +1,15 @@
+# Xcode / Swift
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.ipa
+*.dSYM.zip
+*.dSYM
+.swiftpm/
+.build/
+Packages/
+# macOS / Windows
+.DS_Store
+Thumbs.db
